@@ -1,6 +1,7 @@
 **Zápisnica z tímového stretnutia**
 
 Dátum: 11.10.2018
+
 Prítomní: Martin Bernát, Dávid Šuba
 
 Agenda:
