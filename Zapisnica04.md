@@ -8,7 +8,7 @@ Agenda bola nasledovná:
 * veronika - podrobná špecifikácia vonkajších interfejsov - ak aplikácia komunikuje s inými aplikáciami, súbormi, zariadeniami - tieto musia byť jasne a podrobne definované verzia1 **nezačaté (zdravotné problémy)**
 * filip - podrobný dátový model perzistentných údajov, formátov súborov, komunikačných protokolov. verzia1 **ok**
 * martin - návrh používateľského rozhrania (ak projekt má GUI) - nakreslené a popísané všetky dialógy, okná a stránky,      ktorými aplikácia komunikuje s používateľom - túto časť treba konzultovať so zadávateľom. verzia1 **ok**
-* dávid - Zrozumiteľný a jednoznačný návrh implementácie, podľa ktorého sa dá aplikácia vyvinúť a ktorý bude obsahovať: UML component diagram, UML class diagram, a aspoň jeden z dvojice UML state a UML sequence diagram, zrozumiteľne vysvetlenú architektúru, rozdelenie na časti (moduly) a ich interfejsy, využité technológie, cieľové prostredie nasadenia do prevádzky.verzia1 **ok**
+* dávid - UML component diagram, UML state verzia1 **ok**
 
 Konštatovanie: Spravilo sa takmer všetko, čo sa dohodlo, nevyriešili sme iné možnosti generovania rástra .
 
