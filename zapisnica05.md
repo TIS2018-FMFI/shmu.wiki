@@ -1,4 +1,4 @@
-# Zápisnica zo stretnutia 10.11.2018
+# Zápisnica zo stretnutia 15.11.2018
 
 ## Prítomní: Martin Bernát, Filip Pavlove, Dávid Šuba, Veronika Miženková 
 
