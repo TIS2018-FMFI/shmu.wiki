@@ -17,7 +17,7 @@ Konštatovanie: spravilo takmer všetko.
 * treba zadávateľovi riešeniera generovania máp, ukázať mu GIU (z návrhu)
 * rozdenie návrhu testovacích scenárov
 * vyriešenie refreshovania stránky
-* rozdelenie implementácie na celky za ktoré bude zopovedný každý člen skupiny, filip to rozdelí
+* rozdelenie implementácie na celky za ktoré bude zopovedný každý člen skupiny, David to rozdelil
 * vytvorenie issue s daným rozdelením
 
 
