@@ -23,7 +23,7 @@ Konštatovanie: spravilo sa čo sa malo.
 
 david - vytvorenie testovacich scenarov, naipmlementovanie martinovho html suboru do projektu, spristupnenie novej verzie projektu pre GUI
 
-veronika - vytvorenie testovacich scenarov, sformatovanie dokumentu testovacie scenare
+veronika - vytvorenie testovacich scenarov, sformatovanie dokumentu testovacie scenare, vytvorenie stanic v javascripte
 
 filip - vytvorenie testovacich scenarov, vytvorenie metód na sformátovanie dát z pythonu tak aby boli čitateľné pre javascript.
 
