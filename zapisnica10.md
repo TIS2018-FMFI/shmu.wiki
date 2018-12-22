@@ -1,4 +1,4 @@
-# Zápisnica zo stretnutia 12.12.2018
+# Zápisnica zo stretnutia 22.12.2018
 
 ## Prítomní: Martin Bernát, Filip Pavlove, Dávid Šuba, Veronika Miženková 
 
