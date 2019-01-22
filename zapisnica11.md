@@ -1,4 +1,4 @@
-# Zápisnica zo stretnutia 22.12.2018
+# Zápisnica zo stretnutia 22.1.2019
 
 ## Prítomní: Martin Bernát, Filip Pavlove, Dávid Šuba 
 
